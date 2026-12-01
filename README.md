@@ -64,9 +64,9 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Enkasa Homes is a boutique real estate brokerage based in the East Bay, California. They specialize in residential property sales and have brokered over $300 million in Bay Area homes. The firm partners with Diamond Construction and Development, offering personalized service to buyers and sellers. Their website provides listings, market insights, and contact information for clients seeking to buy or sell homes in the region.
+Enkasa Homes is a real estate brokerage based in the East Bay region, offering residential and commercial property services. The company provides listings, market insights, and client support through its website, focusing on personalized service and community engagement. As a local brokerage, Enkasa Homes connects buyers, sellers, and renters with tailored solutions and expert guidance throughout the transaction process.
 
-**Areas:** RealEstate · Brokerage · BayArea · Residential · Company
+**Areas:** Real Estate · Brokerage · East Bay · Residential · Commercial
 
 ## Enkasa Homes on APIs.io
 
@@ -103,14 +103,14 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Developer ergonomics | 9.5 |
 | Access clarity | 8.5 |
 
-**Agent readiness 0.0** — human-only
+**Agent readiness 3.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | — |
+| MCP Server | documented (partial credit) |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
